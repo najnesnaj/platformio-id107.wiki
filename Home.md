@@ -1,1 +1,1 @@
-Welcome to the platformio-id107 wiki!
+Welcome to the Open Source Smart Watch wiki!
