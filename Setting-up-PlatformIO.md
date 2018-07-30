@@ -39,6 +39,9 @@ create a directory "boards" and place  id107.json under this directory
 
 id107.json contains compilerflags which refer to softdevice S130 : -DS130 -DNRF51_S130
 
+edit this file and replace compilerflags with "-DARDUINO_GENERIC -DS110 -DNRF51_S110", this will allow the application to work with the software device present on the watch.
+
+
 if not - BLEperipheral will not work
 
 cp  directory id107 from this repository to ~/.platformio/packages/framework-arduinonordicnrf5/variants/id107   (this contains the variant definitions for id107 (pinout etc))
