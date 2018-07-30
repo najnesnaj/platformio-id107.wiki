@@ -1,4 +1,4 @@
-# Welcome to the Open Source Smartwatch Wiki!
+# 1 Welcome to the Open Source Smartwatch Wiki!
 
 Quite a few chinese Manufacterers use the Nordic 51822 chip for their smartwatches.
 
