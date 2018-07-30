@@ -10,6 +10,7 @@ You have to specify this in plaformio json or arduino IDE.
 The bluetooth legacy method, uses an init packet and a hexfile, bundled in a zip-file
 1.  application.dat
 2. application.hex
+
 This is the method, that is used by the standard firmware.
 Unfortunately you cannot replace the bootloader with this method (yet ....)
 The application.dat contains : 
