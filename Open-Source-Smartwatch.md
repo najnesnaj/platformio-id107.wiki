@@ -19,7 +19,7 @@ In order to upload an arduino application:
 Once the device is in "update" mode, we can send the application wirelessly to the watch. FOTA (Firmware Over The Air)
 Hence you do not need to open up the watch, nor do you need a special device to upload (a bluetooth 4.0 compatible connection will do, for instance a smartphone)
 
-To create applications, a arduino GUI, or a [PlatformIO](https://platformio.org/) will do.
+To create applications, an arduino GUI, or a [PlatformIO](https://platformio.org/) will do.
 
 
 
