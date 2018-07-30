@@ -7,7 +7,7 @@ There are three upload methods :
 If you open the watch, you can connect SWDIO SWCLK GND and VCC to a black magic probe, stlink, segger Jlink ...
 You have to specify this in plaformio json or arduino IDE.
 
-The bluetooth legacy method, uses an init packet and a hexfile
+The bluetooth legacy method, uses an init packet and a hexfile, bundled in a zip-file
 1.  application.dat
 2. application.hex
 This is the method, that is used by the standard firmware.
