@@ -51,3 +51,4 @@ under directory platformio-id107 is an example ini-file
 ## HOWTO use?
 
 to compile : platformio run
+this generates a "firmware.hex file" under .pioenvs/id107
