@@ -7,6 +7,7 @@ In your sketch you have to include a service (see eg the ledswitch service of sa
 -resets the nrf51
 
 sd_power_gpregret_set(0xBB); //in honour of Brigitte Bardot -- initiales BB
+
 NVIC_SystemReset();
 
 
