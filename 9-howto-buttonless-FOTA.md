@@ -6,6 +6,12 @@ In your sketch you have to include a service (see eg the ledswitch service of sa
 -sets a value in the GPREGRET register (0xBB)
 -resets the nrf51
 
+sd_power_gpregret_set(0xBB); //in honour of Brigitte Bardot -- initiales BB
+NVIC_SystemReset();
+
+
+
+
 The bootloader can be modified as follows : 
 components/libraries/bootloader/dfu nrf_dfu.c
 
