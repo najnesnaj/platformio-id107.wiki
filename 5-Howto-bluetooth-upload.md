@@ -36,8 +36,9 @@ please include a method in your sketch to return to the bootloader
 * a bluetooth service
 
 In order to switch to bootloader mode you need to :
-*sd_power_gpregret_set(0xBB); //set register to value 
-*NVIC_SystemReset(); //softreset
+
+* sd_power_gpregret_set(0xBB); //set register to value 
+* NVIC_SystemReset(); //softreset
 
 
 
