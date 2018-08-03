@@ -1,0 +1,25 @@
+The original firmware uses a non secure bootloader.
+
+It can be activated by send 0x01 0x01 to 00000af6-0000-1000-8000-00805f9b34fb
+(nrf connect app or with bluez-put values between quotes)
+
+Now you can upload your application (2 files)
+application.hex
+application.dat
+
+there is a script "gen_dat" that generates the application.dat for you
+
+
+
+In order to keep on using the "original" bootloader: 
+
+please include a method in your sketch to return to the bootloader
+* reset button
+* a bluetooth service
+
+In order to switch to bootloader mode you need to :
+*sd_power_gpregret_set(0xBB); //set register to value 
+*NVIC_SystemReset(); //softreset
+
+
+
